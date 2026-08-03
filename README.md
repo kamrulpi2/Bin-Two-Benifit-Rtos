@@ -1,4 +1,6 @@
 # Smart Dustbin AI — ESP32 DevKit V1 (FreeRTOS)
+![Uploading a98c6572-411f-45db-9f0b-133faff7defa.jpeg…]()
+
 
 A complete, ready-to-upload touchless smart dustbin project for the ESP32
 DevKit V1, built with FreeRTOS multitasking and a premium animated OLED UI.
